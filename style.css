@@ -1,0 +1,117 @@
+:root {
+    --pehmeä-pinkki: rgba(85, 50, 95, 0.233);
+    --pehmea-tausta: rgb(252, 249, 240);
+    --taitettu-harmaa: rgb(102, 99, 89);
+    --pehmea-harmaa:rgb(146, 146, 134);
+    --huomattava-vari:rgb(146, 131, 82);
+    --vahva-violetti:rgb(57, 23, 58);
+}
+.wrapper{
+    width: 800px;
+    margin: auto;
+}
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(50, 50, 50);
+    background-color: var(--pehmea-tausta);
+    margin: 0;
+    }
+
+h1 {
+    font-size: x-large;
+    color: var(--taitettu-harmaa);
+}
+h2 {
+    font-size: larger;
+    color: var(--taitettu-harmaa)
+}
+a {
+    color: var(--huomattava-vari);
+}
+a:hover{
+    text-decoration: none;
+}
+a:visited{
+    color: var(--vahva-violetti);
+}
+
+article{
+    margin: auto 32px auto 32px;
+}
+
+header {
+    padding-top: 8px;
+    padding-bottom: 16px;
+}
+.header-content {
+    margin-left: 32px;
+    margin-right: 32px;
+}
+
+.footer-content {
+    margin-left: 64px;
+    margin-right: 64px;
+    padding-bottom: 16px;
+    padding-top: 8px;
+}
+.advertisement {
+    display: flex;
+    justify-content: center;
+}
+.advertisement h2{
+    margin-top: 32px;
+}
+
+.date {
+    margin-left: 16px;
+}
+
+.person {
+    margin-left: 32px;
+    font-style: italic;
+}
+
+.lead {
+    padding-top: 8px;
+    font-weight: bold;
+    color: var(--taitettu-harmaa);
+}
+
+blockquote{
+    font-family: Helvetica;
+    font-size: large;
+    font-style: italic;
+    color: var(--taitettu-harmaa);
+}
+
+.image{
+    display: flex;
+    justify-content: center;
+
+}
+
+.divider {
+    display: flex;
+    justify-content: center;
+}
+
+@media (max-width: 820px) {
+    .advertisement{
+        display: block;
+    }
+    img {
+        float:none;
+        width: 90%;
+    }
+    .wrapper {
+        width: 92%;
+    }
+}
+@media (max-width:450px) {
+    .person{
+        margin-left: 16px;
+    }
+    img{
+        display: none;
+    }
+}
